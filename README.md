@@ -1,82 +1,37 @@
-# Shopee Consumer Repurchase Intention Analysis
-### Understanding the Influence of Digital Atmospherics and Shopping Values
+# Consumer Insights & Quantitative Research
 
-**Category:** Consumer Insights & Quantitative Research  
-**Tools:** IBM SPSS Statistics  
-**Methods:** Reliability Analysis, EFA, PCA, Multiple Regression  
-**Project Type:** Academic Group Research | March 2026
+A collection of research projects focused on understanding consumer behaviour, identifying key behavioural drivers, and translating data into actionable marketing insights.
 
----
+## Areas of Interest
 
-## 1. Project Overview
+- Consumer Behaviour & Customer Insights
+- Quantitative Market Research
+- Customer Segmentation & Profiling
+- Purchase Intention & Customer Retention
+- Statistical Analysis & Hypothesis Testing
 
-This quantitative research investigates the factors influencing university students' repurchase intention on Shopee in Ho Chi Minh City, Vietnam.
+## Technical Skills
 
-Against the growing competition in Vietnam's e-commerce market, the study examines how digital platform attributes influence consumers' shopping values, satisfaction, and repurchase intention.
-
-The research aims to generate consumer insights and provide data-driven recommendations to strengthen customer retention.
-
-## 2. Business Problem & Research Objectives
-
-**Business Problem:** What drives university students to continue purchasing on Shopee rather than switching to competing platforms?
-
-**Research Objectives:**
-- Examine the influence of digital atmospherics on shopping values.
-- Identify key drivers of consumer satisfaction and repurchase intention.
-- Develop marketing recommendations to improve customer retention.
-
-## 3. Data & Methodology
-
-| Research Component | Description |
+| Category | Tools & Methods |
 |---|---|
-| Research Approach | Quantitative Survey |
-| Target Population | University students in Ho Chi Minh City |
-| Sampling Method | Convenience Sampling |
-| Valid Responses | 108 |
-| Measurement | Five-point Likert Scale |
-| Software | IBM SPSS Statistics |
-| Framework | Stimulus-Organism-Response (S-O-R) |
+| Statistical Software | IBM SPSS Statistics |
+| Data Collection | Qualtrics, Google Forms |
+| Statistical Analysis | T-tests, ANOVA, Correlation, Regression |
+| Multivariate Analysis | EFA, PCA, Logistic Regression |
+| Segmentation | Hierarchical Clustering, K-means |
 
-## 4. Analytical Skills Demonstrated
+## Selected Projects
 
-- Descriptive Statistics & Data Interpretation
-- Scale Reliability Testing (Cronbach's Alpha)
-- Exploratory Factor Analysis (EFA)
-- Principal Component Analysis (PCA)
-- Multiple Linear Regression
-- Hypothesis Testing
-- Consumer Behaviour Analysis
-- Translating Statistical Findings into Marketing Insights
+- [Second-Hand Clothing Purchase Intention](./secondhand-fashion-purchase-intention/) — Consumer psychology and sustainable fashion adoption.
+- [Shopee Consumer Repurchase Intention](./shopee-repurchase-intention/) — Digital shopping experience and repurchase behaviour.
+- [Grab Consumer Repurchase Intention](./grab-repurchase-intention/) — Pricing perception, social influence, and service performance.
 
-## 5. Key Findings
+## Research Approach
 
-| Research Findings | Statistical Results |
-|---|---|
-| Entertainment positively influences Utilitarian Shopping Value | β = 0.258, p = 0.009 |
-| Entertainment positively influences Hedonic Shopping Value | β = 0.335, p = 0.003 |
-| Trust positively influences Utilitarian Shopping Value | β = 0.291, p = 0.007 |
-| Shopping Values positively influence Satisfaction | β = 0.449 and β = 0.413, both p < 0.001 |
-| Satisfaction positively influences Repurchase Intention | β = 0.553, p < 0.001 |
+Applying quantitative and qualitative research methods to explore consumer behaviour, interpret statistical findings, and develop evidence-based marketing recommendations.
 
-The final EFA reported a KMO of 0.872, with factor loadings ranging from 0.584 to 0.855. However, some theoretically distinct constructs showed overlap.
+## Repository Structure
 
-## 6. Marketing Insights & Recommendations
+Each project is organised in a separate folder containing its README, research documentation, analytical outputs, and selected visualisations.
 
-**1. Strengthen Entertainment-Driven Engagement**
-
-Enhance interactive experiences through livestreaming, gamification, and influencer-led activities.
-
-**2. Reinforce Consumer Trust**
-
-Improve seller verification, transaction security, and transparency in return and refund policies.
-
-**3. Maintain Functional Usability**
-
-Maintain a reliable and user-friendly platform while prioritising stronger engagement and trust-building initiatives.
-
-## 7. Limitations
-
-- The sample was limited to 108 university students in Ho Chi Minh City.
-- Convenience sampling may introduce selection bias.
-- EFA indicated overlap between certain theoretical constructs.
-- The cross-sectional design limits the ability to examine changes in consumer behaviour over time.
+*This portfolio includes individual and collaborative academic projects. Findings should be interpreted within each study's scope and limitations.*
