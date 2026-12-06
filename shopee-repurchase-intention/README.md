@@ -80,3 +80,8 @@ Maintain a reliable and user-friendly platform while prioritising stronger engag
 - Convenience sampling may introduce selection bias.
 - EFA indicated overlap between certain theoretical constructs.
 - The cross-sectional design limits the ability to examine changes in consumer behaviour over time.
+
+
+**Academic Context:** Surveys and Multivariate Analysis | March 2026
+
+*This was a collaborative academic research project. Findings should be interpreted within the study's sample and methodological limitations. Raw respondent-level data is not included in this public repository.*
